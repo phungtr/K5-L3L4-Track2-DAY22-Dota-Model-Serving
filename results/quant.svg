@@ -1,0 +1,24 @@
+<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 760 360' width='760' height='360' font-family='ui-sans-serif,-apple-system,Segoe UI,Helvetica,Arial,sans-serif' font-size='13'>
+<rect width='760' height='360' rx='12' fill='#ffffff' stroke='#d8dee4'/>
+<text x='70' y='28' font-size='15' font-weight='700' fill='#1f2328'>Quant ladder: tốc độ decode, điểm tiếng Việt, tỉ lệ trùng token đầu</text>
+<line x1='70' x2='590' y1='314.0' y2='314.0' stroke='#d8dee4'/><text x='62' y='318.0' text-anchor='end' fill='#57606a'>0</text>
+<line x1='70' x2='590' y1='238.3' y2='238.3' stroke='#d8dee4'/><text x='62' y='242.3' text-anchor='end' fill='#57606a'>50.0</text>
+<line x1='70' x2='590' y1='162.7' y2='162.7' stroke='#d8dee4'/><text x='62' y='166.7' text-anchor='end' fill='#57606a'>100</text>
+<line x1='70' x2='590' y1='87.0' y2='87.0' stroke='#d8dee4'/><text x='62' y='91.0' text-anchor='end' fill='#57606a'>150</text>
+<text transform='translate(18 180.0) rotate(-90)' text-anchor='middle' fill='#57606a'></text>
+<text x='156.7' y='334' text-anchor='middle' fill='#1f2328'>Qwen3-0.6B-Q4_K_M</text>
+<rect x='94.3' y='74.7' width='38.6' height='239.3' rx='3' fill='#2563eb'/><text x='113.6' y='69.7' text-anchor='middle' fill='#1f2328' font-size='12'>158</text>
+<rect x='135.9' y='233.3' width='38.6' height='80.7' rx='3' fill='#d97706'/><text x='155.2' y='228.3' text-anchor='middle' fill='#1f2328' font-size='12'>53.3</text>
+<rect x='177.5' y='185.9' width='38.6' height='128.1' rx='3' fill='#0f766e'/><text x='196.8' y='180.9' text-anchor='middle' fill='#1f2328' font-size='12'>84.7</text>
+<text x='330.0' y='334' text-anchor='middle' fill='#1f2328'>Qwen3-0.6B-Q8_0</text>
+<rect x='267.6' y='136.0' width='38.6' height='178.0' rx='3' fill='#2563eb'/><text x='286.9' y='131.0' text-anchor='middle' fill='#1f2328' font-size='12'>118</text>
+<rect x='309.2' y='203.0' width='38.6' height='111.0' rx='3' fill='#d97706'/><text x='328.5' y='198.0' text-anchor='middle' fill='#1f2328' font-size='12'>73.3</text>
+<rect x='350.8' y='167.0' width='38.6' height='147.0' rx='3' fill='#0f766e'/><text x='370.1' y='162.0' text-anchor='middle' fill='#1f2328' font-size='12'>97.2</text>
+<text x='503.3' y='334' text-anchor='middle' fill='#1f2328'>Qwen3-0.6B-BF16</text>
+<rect x='440.9' y='213.9' width='38.6' height='100.1' rx='3' fill='#2563eb'/><text x='460.2' y='208.9' text-anchor='middle' fill='#1f2328' font-size='12'>66.2</text>
+<rect x='482.5' y='208.1' width='38.6' height='105.9' rx='3' fill='#d97706'/><text x='501.8' y='203.1' text-anchor='middle' fill='#1f2328' font-size='12'>70.0</text>
+<rect x='524.1' y='162.7' width='38.6' height='151.3' rx='3' fill='#0f766e'/><text x='543.4' y='157.7' text-anchor='middle' fill='#1f2328' font-size='12'>100</text>
+<rect x='606' y='49' width='14' height='14' rx='3' fill='#2563eb'/><text x='628' y='60' fill='#1f2328'>tg128 t/s</text>
+<rect x='606' y='71' width='14' height='14' rx='3' fill='#d97706'/><text x='628' y='82' fill='#1f2328'>điểm VN %</text>
+<rect x='606' y='93' width='14' height='14' rx='3' fill='#0f766e'/><text x='628' y='104' fill='#1f2328'>same-top %</text>
+</svg>

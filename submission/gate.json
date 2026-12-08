@@ -1,6 +1,6 @@
 {
- "max_mean_kld": null,
- "min_same_top_pct": null,
- "max_vi_drop_pts": null,
- "why": ""
+ "max_mean_kld": 0.10,
+ "min_same_top_pct": 85,
+ "max_vi_drop_pts": 5,
+ "why": "KLD ≤ 0,10 và top-1 ≥ 85 % giữ phân phối token gần bản 16 bit; tụt ≤ 5 điểm (khoảng 1–2 câu trên 30) là mức nhiễu chấp nhận được với tập 30 task tiếng Việt."
 }
